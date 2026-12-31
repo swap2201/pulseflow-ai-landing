@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PulseFlow — Turn Raw Data Into Autonomous Decisions</title>
+  <meta name="description" content="PulseFlow is the AI-native workflow and analytics platform built for fast-moving product, ops, and revenue teams." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Background -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="orb orb-1" aria-hidden="true"></div>
+  <div class="orb orb-2" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none">
+            <path d="M4 13h4l2.5-6 4 10 2.5-4H20" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span>PulseFlow</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#features">Features</a>
+        <a href="#demo">Live Demo</a>
+        <a href="#workflow">How It Works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#pricing" class="btn btn-ghost">Sign in</a>
+        <a href="#cta" class="btn btn-primary">Start Free</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="badge reveal">
+          <span class="badge-dot"></span>
+          <span>PulseFlow 2.4 is live — Autonomous Agents &amp; SQL Copilot</span>
+          <svg viewBox="0 0 20 20" width="14" height="14" fill="none"><path d="M7.5 4.5l5 5.5-5 5.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+
+        <h1 class="hero-title reveal">
+          Ship faster with<br />
+          <span class="gradient-text">AI workflows</span> that actually<br />
+          think ahead.
+        </h1>
+
+        <p class="hero-sub reveal">
+          Connect your data stack in minutes. PulseFlow monitors anomalies, drafts executive
+          summaries, and automates repetitive ops—without writing fragile glue code.
+        </p>
+
+        <div class="hero-cta reveal">
+          <a href="#cta" class="btn btn-primary btn-lg">
+            Start free 14-day trial
+            <svg viewBox="0 0 20 20" width="16" height="16" fill="none"><path d="M4 10h12m-5-5l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#demo" class="btn btn-secondary btn-lg">
+            <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor"><path d="M6.5 4.5v11l9-5.5-9-5.5z"/></svg>
+            Try interactive demo
+          </a>
+        </div>
+
+        <div class="hero-meta reveal">
+          <span>✓ No credit card required</span>
+          <span>✓ SOC 2 Type II ready</span>
+          <span>✓ 2-minute setup</span>
+        </div>
+
+        <!-- Product Mockup -->
+        <div class="mockup-shell reveal" id="demo">
+          <div class="mockup-bar">
+            <div class="window-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="mockup-url">app.pulseflow.ai / workspace / revenue-agent</div>
+            <div class="status-pill"><span class="pulse-dot"></span>Live Sync</div>
+          </div>
+
+          <div class="mockup-body">
+            <!-- Sidebar -->
+            <aside class="mock-sidebar">
+              <div class="mock-brand">Acme Growth</div>
+              <button class="mock-tab active" data-prompt="revenue">
+                <svg viewBox="0 0 20 20" width="15" height="15" fill="none"><path d="M3 14l4-4 3 3 7-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Revenue Pulse
+              </button>
+              <button class="mock-tab" data-prompt="churn">
+                <svg viewBox="0 0 20 20" width="15" height="15" fill="none"><circle cx="10" cy="10" r="6.5" stroke="currentColor" stroke-width="1.8"/><path d="M10 6.5v4l2.5 1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                Churn Watch
+              </button>
+              <button class="mock-tab" data-prompt="ops">
+                <svg viewBox="0 0 20 20" width="15" height="15" fill="none"><rect x="3" y="4" width="14" height="12" rx="2.5" stroke="currentColor" stroke-width="1.8"/><path d="M7 9h6M7 12.5h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                SQL Copilot
+              </button>
+              <div class="mock-sidebar-foot">
+                <div class="mini-label">CONNECTED SOURCES</div>
+                <div class="source-chip">Postgres</div>
+                <div class="source-chip">Stripe</div>
+                <div class="source-chip">Slack</div>
+              </div>
+            </aside>
+
+            <!-- Main App Panel -->
+            <div class="mock-main">
+              <div class="mock-kpis">
+                <div class="mini-kpi">
+                  <span class="mini-kpi-lbl" id="kpi1Lbl">Monthly Recurring Rev</span>
+                  <strong id="kpi1Val">$184,240</strong>
+                  <span class="trend up" id="kpi1Tr">+24.8%</span>
+                </div>
+                <div class="mini-kpi">
+                  <span class="mini-kpi-lbl" id="kpi2Lbl">Automated Runs</span>
+                  <strong id="kpi2Val">12,480</strong>
+                  <span class="trend up" id="kpi2Tr">+41.2%</span>
+                </div>
+                <div class="mini-kpi">
+                  <span class="mini-kpi-lbl" id="kpi3Lbl">Hours Saved / mo</span>
+                  <strong id="kpi3Val">318 hrs</strong>
+                  <span class="trend up" id="kpi3Tr">99.4% SLA</span>
+                </div>
+              </div>
+
+              <!-- Sparkline / Chart Card -->
+              <div class="mock-chart-card">
+                <div class="mock-chart-head">
+                  <span id="chartTitle">Live Revenue Forecast (Next 30 Days)</span>
+                  <span class="chart-tag" id="chartTag">AI Confidence: 96.2%</span>
+                </div>
+                <svg viewBox="0 0 600 130" class="mock-svg" id="mockChartSvg" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.45"/>
+                      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+                    </linearGradient>
+                  </defs>
+                  <g stroke="rgba(148,163,184,0.14)" stroke-dasharray="4 4">
+                    <line x1="0" y1="30" x2="600" y2="30"/>
+                    <line x1="0" y1="70" x2="600" y2="70"/>
+                    <line x1="0" y1="110" x2="600" y2="110"/>
+                  </g>
+                  <path id="mockArea" d="M0,108 L65,98 L130,86 L195,90 L260,72 L325,60 L390,64 L455,40 L520,28 L600,14 L600,130 L0,130 Z" fill="url(#areaGrad)"/>
+                  <path id="mockLine" d="M0,108 L65,98 L130,86 L195,90 L260,72 L325,60 L390,64 L455,40 L520,28 L600,14" fill="none" stroke="#818cf8" stroke-width="2.8" stroke-linecap="round"/>
+                  <circle id="mockDot" cx="520" cy="28" r="5" fill="#22d3ee" stroke="#0b1020" stroke-width="2.5"/>
+                </svg>
+              </div>
+
+              <!-- AI Copilot Output -->
+              <div class="mock-ai-box">
+                <div class="ai-avatar">PF</div>
+                <div class="ai-text">
+                  <div class="ai-label">PulseFlow Agent &bull; Instant Insight</div>
+                  <p id="aiOutput">Net expansion surged <strong>+24.8%</strong> this month, driven by annual upgrades from mid-market teams in North America. I drafted a Slack digest and scheduled follow-ups for 14 expansion-ready accounts.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Logo Strip -->
+    <section class="logos">
+      <div class="container">
+        <p class="logos-title">TRUSTED BY MODERN PRODUCT &amp; DATA TEAMS AT</p>
+        <div class="logo-row">
+          <span>NOVAFLOW</span>
+          <span>KINETIC</span>
+          <span>MERIDIAN</span>
+          <span>STACKLY</span>
+          <span>ORBITAL</span>
+          <span>VERTEXLAB</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bento Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">CAPABILITIES</span>
+          <h2>Everything you need to automate growth.</h2>
+          <p>One unified workspace replacing brittle dashboards, manual spreadsheets, and disconnected cron scripts.</p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-wide reveal">
+            <div class="icon-box indigo">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Autonomous Workflow Agents</h3>
+            <p>Trigger multi-step playbooks automatically when revenue dips, leads spike, or pipelines stall. Built-in guardrails keep humans in control for sensitive actions.</p>
+            <div class="flow-pills">
+              <span>Stripe Event</span>
+              <i>→</i>
+              <span>AI Summary</span>
+              <i>→</i>
+              <span>Slack Alert</span>
+              <i>→</i>
+              <span>CRM Update</span>
+            </div>
+          </article>
+
+          <article class="bento-card reveal">
+            <div class="icon-box cyan">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Natural Language SQL</h3>
+            <p>Ask questions in plain English. PulseFlow writes verified, read-only SQL against your warehouse and renders instant visuals.</p>
+          </article>
+
+          <article class="bento-card reveal">
+            <div class="icon-box violet">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none"><path d="M4 18V9m6 9V5m6 13v-7m4 7v-4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Real-Time Anomaly Radar</h3>
+            <p>Spot conversion drops, billing spikes, and SLA delays hours before customers notice—with root-cause breakdowns included.</p>
+          </article>
+
+          <article class="bento-card bento-wide reveal">
+            <div class="icon-box emerald">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Enterprise-Grade Security &amp; Governance</h3>
+            <p>Zero training on your customer data. Role-based permissions, audit logs, SSO, and private VPC deployment keep compliance effortless.</p>
+            <div class="sec-badges">
+              <span>SOC 2 Type II</span>
+              <span>GDPR Ready</span>
+              <span>AES-256 Encryption</span>
+              <span>Read-Only Connectors</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section section-alt" id="workflow">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">HOW IT WORKS</span>
+          <h2>From raw chaos to live insights in 3 steps.</h2>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card reveal">
+            <div class="step-num">01</div>
+            <h3>Connect your stack</h3>
+            <p>Plug in Postgres, Snowflake, Stripe, HubSpot, or Google Sheets with one-click OAuth and zero ETL maintenance.</p>
+          </div>
+          <div class="step-card reveal">
+            <div class="step-num">02</div>
+            <h3>Describe the outcome</h3>
+            <p>Set goals in plain English—like “alert sales if trial activation drops below 35%”—and let PulseFlow draft the logic.</p>
+          </div>
+          <div class="step-card reveal">
+            <div class="step-num">03</div>
+            <h3>Monitor &amp; ship faster</h3>
+            <p>Approve actions in Slack or email, share live dashboards with stakeholders, and track hours saved automatically.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">PRICING</span>
+          <h2>Simple plans that scale with your team.</h2>
+          <div class="billing-toggle">
+            <span class="b-lbl active" id="lblMonthly">Monthly</span>
+            <button class="switch" id="billingSwitch" role="switch" aria-checked="false" aria-label="Toggle annual billing">
+              <span class="switch-knob"></span>
+            </button>
+            <span class="b-lbl" id="lblAnnual">Annual <em class="save-pill">Save 20%</em></span>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="price-card reveal">
+            <h3>Starter</h3>
+            <p class="price-desc">For small teams testing AI workflows.</p>
+            <div class="price-amount"><span class="currency">$</span><span class="p-val" data-monthly="0" data-annual="0">0</span><span class="period">/mo</span></div>
+            <a href="#cta" class="btn btn-secondary btn-full">Get started free</a>
+            <ul class="feat-list">
+              <li>3 active workflows</li>
+              <li>2 data connectors</li>
+              <li>1,000 agent runs / month</li>
+              <li>Community support</li>
+            </ul>
+          </div>
+
+          <div class="price-card featured reveal">
+            <div class="popular-tag">Most Popular</div>
+            <h3>Growth</h3>
+            <p class="price-desc">For scaling product, ops &amp; data teams.</p>
+            <div class="price-amount"><span class="currency">$</span><span class="p-val" data-monthly="49" data-annual="39">49</span><span class="period">/mo</span></div>
+            <a href="#cta" class="btn btn-primary btn-full">Start 14-day free trial</a>
+            <ul class="feat-list">
+              <li>Unlimited workflows</li>
+              <li>15+ live connectors</li>
+              <li>50,000 agent runs / month</li>
+              <li>SQL Copilot &amp; anomaly alerts</li>
+              <li>Priority Slack support</li>
+            </ul>
+          </div>
+
+          <div class="price-card reveal">
+            <h3>Enterprise</h3>
+            <p class="price-desc">Custom scale, security &amp; dedicated support.</p>
+            <div class="price-amount"><span class="p-text">Custom</span></div>
+            <a href="#cta" class="btn btn-secondary btn-full">Contact sales</a>
+            <ul class="feat-list">
+              <li>Unlimited agent runs</li>
+              <li>SSO / SAML &amp; RBAC</li>
+              <li>Private VPC deployment</li>
+              <li>Custom SLA &amp; solutions engineer</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">LOVED BY TEAMS</span>
+          <h2>Real outcomes, zero fluff.</h2>
+        </div>
+
+        <div class="test-grid">
+          <div class="test-card reveal">
+            <p>“PulseFlow replaced four separate reporting dashboards in a single afternoon. Our ops standup went from 45 minutes to 10.”</p>
+            <div class="test-author">
+              <div class="avatar av-1">AR</div>
+              <div><strong>Ananya Rao</strong><span>Head of Ops, NovaFlow</span></div>
+            </div>
+          </div>
+          <div class="test-card reveal">
+            <p>“The SQL Copilot feels like having an extra analytics engineer on call. Non-technical PMs finally self-serve reliable metrics.”</p>
+            <div class="test-author">
+              <div class="avatar av-2">MK</div>
+              <div><strong>Marcus Kim</strong><span>VP Product, Kinetic</span></div>
+            </div>
+          </div>
+          <div class="test-card reveal">
+            <p>“Anomaly radar caught a regional checkout issue 3 hours before support tickets spiked. It paid for itself in the first week.”</p>
+            <div class="test-author">
+              <div class="avatar av-3">PS</div>
+              <div><strong>Priya Sharma</strong><span>Growth Lead, Stackly</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container faq-wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2>Frequently asked questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item reveal">
+            <button class="faq-q">Do I need coding skills to use PulseFlow?<span>+</span></button>
+            <div class="faq-a"><p>Not at all. Describe your workflow or metric in plain English, and PulseFlow builds the query, visualization, and alert rule automatically.</p></div>
+          </div>
+          <div class="faq-item reveal">
+            <button class="faq-q">Is our company data used to train external models?<span>+</span></button>
+            <div class="faq-a"><p>Never. Your warehouse data stays encrypted inside isolated tenants with zero retention on third-party training pipelines.</p></div>
+          </div>
+          <div class="faq-item reveal">
+            <button class="faq-q">How long does setup actually take?<span>+</span></button>
+            <div class="faq-a"><p>Most teams connect Postgres or Stripe and generate their first live executive summary in under 3 minutes.</p></div>
+          </div>
+          <div class="faq-item reveal">
+            <button class="faq-q">Can we cancel or switch plans anytime?<span>+</span></button>
+            <div class="faq-a"><p>Yes. Upgrade, downgrade, or cancel with a single click from workspace billing—no lock-in contracts.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="section" id="cta">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <h2>Ready to put your ops on autopilot?</h2>
+          <p>Join 2,400+ modern teams turning raw data into fast, confident decisions.</p>
+          <form class="cta-form" id="waitlistForm">
+            <input type="email" id="emailInput" placeholder="Enter your work email" required />
+            <button type="submit" class="btn btn-primary btn-lg">Get Started Free</button>
+          </form>
+          <div class="form-msg" id="formMsg"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <span class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none">
+              <path d="M4 13h4l2.5-6 4 10 2.5-4H20" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span>PulseFlow</span>
+        </a>
+        <p>Autonomous AI workflows &amp; analytics for high-velocity teams.</p>
+      </div>
+      <div class="footer-links">
+        <div><h4>Product</h4><a href="#features">Features</a><a href="#demo">Live Demo</a><a href="#pricing">Pricing</a></div>
+        <div><h4>Company</h4><a href="#workflow">How It Works</a><a href="#faq">FAQ</a><a href="#cta">Contact</a></div>
+        <div><h4>Legal</h4><a href="#cta">Privacy</a><a href="#cta">Terms</a><a href="#cta">Security</a></div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2027 PulseFlow Inc. Concept UI design showcase.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
