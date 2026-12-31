@@ -2,7 +2,8 @@
 
 A modern, responsive **AI SaaS marketing landing page** concept featuring a dark-glass visual system, interactive product demo mockup, billing toggle, bento feature grid, FAQ accordion, and smooth scroll animations.
 
-**Live Demo:** https://swap2201.github.io/pulseflow-ai-landing/
+**Live Demo (Vercel):** https://pulseflow-ai-landing.vercel.app/  
+**Mirror (GitHub Pages):** https://swap2201.github.io/pulseflow-ai-landing/
 
 ## Highlights
 - **Interactive Product Demo:** Switch between *Revenue Pulse*, *Churn Watch*, and *SQL Copilot* views with animated SVG trendlines and live KPI updates.
